@@ -1,0 +1,76 @@
+{
+  "PEREMENA_START": {
+    "active": true,
+    "expiresAt": "2026-12-14T23:59:59+03:00",
+    "clips": 100,
+    "perk": "fast_magnet",
+    "skin": ["char_glasses", "char_cap"]
+  },
+  "TETRAD_KLETKA": {
+    "active": true,
+    "expiresAt": "2026-12-15T23:59:59+03:00",
+    "clips": 100,
+    "perk": "lucky_xp",
+    "skin": ["char_cat", "char_headphones"]
+  },
+  "KRASNAYA_PASTA": {
+    "active": true,
+    "expiresAt": "2026-12-16T23:59:59+03:00",
+    "clips": 120,
+    "perk": "turbo_start",
+    "skin": ["char_chef", "char_mohawk"],
+    "pen": "pen_red"
+  },
+  "KAMCHATKA_CLUB": {
+    "active": true,
+    "expiresAt": "2026-12-17T23:59:59+03:00",
+    "clips": 120,
+    "perk": "clip_rain",
+    "skin": ["char_pirate", "char_detective"]
+  },
+  "CHERNOVIK_PRO": {
+    "active": true,
+    "expiresAt": "2026-12-18T23:59:59+03:00",
+    "clips": 150,
+    "perk": "paper_orbit",
+    "skin": ["char_ninja", "char_horns"],
+    "pen": "pen_green"
+  },
+  "DVOYNOY_NAZHIM": {
+    "active": true,
+    "expiresAt": "2026-12-19T23:59:59+03:00",
+    "clips": 150,
+    "perk": "crit_pen",
+    "skin": ["char_halo", "char_calc"]
+  },
+  "GROZA_PEDSOVETA": {
+    "active": true,
+    "expiresAt": "2026-12-20T23:59:59+03:00",
+    "clips": 180,
+    "perk": "boss_slayer",
+    "skin": ["char_ghost", "char_viking"]
+  },
+  "ZOLOTOE_PERO": {
+    "active": true,
+    "expiresAt": "2026-12-21T23:59:59+03:00",
+    "clips": 200,
+    "perk": "double_start",
+    "skin": ["char_knight", "char_wizard"],
+    "pen": "pen_gold"
+  },
+  "ZAVUCH_NE_PROYDET": {
+    "active": true,
+    "expiresAt": "2026-12-22T23:59:59+03:00",
+    "clips": 250,
+    "perk": "ink_shield",
+    "skin": ["char_astro", "char_crown"]
+  },
+  "DIREKTOR_FINAL": {
+    "active": true,
+    "expiresAt": "2026-12-23T23:59:59+03:00",
+    "clips": 500,
+    "perk": "second_chance",
+    "skin": "char_fox",
+    "pen": "pen_multi"
+  }
+}

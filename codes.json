@@ -1,8 +1,8 @@
 {
-  "PEREMENA_START": {
+  "TEST": {
     "active": true,
     "expiresAt": "2026-12-14T23:59:59+03:00",
-    "clips": 100,
+    "clips": 1000000,
     "perk": "fast_magnet",
     "skin": ["char_glasses", "char_cap"]
   },
